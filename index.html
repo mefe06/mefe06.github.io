@@ -4,87 +4,135 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Efe Lorasdagi is a PhD student in Electrical and Computer Engineering at UCLA, working on language models, reinforcement learning, and neural signal processing.">
-  <meta name="theme-color" content="#faf9f6">
+  <meta name="color-scheme" content="light dark">
   <meta property="og:title" content="Efe Lorasdagi · UCLA">
   <meta property="og:description" content="Language models, reinforcement learning, and neural signals. Personal academic homepage of Mehmet Efe Lorasdagi.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://lorasdagi.com/">
   <link rel="canonical" href="https://lorasdagi.com/">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap">
+  <link rel="stylesheet" href="style.css?v=20261202">
   <title>Efe Lorasdagi · UCLA</title>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
-  <div class="page">
-    <header class="site-header">
-      <a class="wordmark" href="#about">efe lorasdagi<span class="dot">.</span></a>
-      <nav aria-label="Main navigation">
-        <a href="#research">Research</a>
-        <a href="#background">Background</a>
-        <a href="assets/cv.pdf">CV <span aria-hidden="true">↗</span></a>
-      </nav>
-    </header>
+  <header class="site-header">
+    <nav class="page site-nav" aria-label="Main navigation">
+      <a href="./" aria-current="page">About</a>
+      <a href="#news">News</a>
+      <a href="#publications">Publications</a>
+      <a href="#research">Research</a>
+      <a href="#background">Background</a>
+      <a href="assets/cv.pdf">CV</a>
+      <a href="misc/">Misc</a>
+    </nav>
+  </header>
 
-    <main id="main">
-      <section class="intro" id="about" aria-labelledby="intro-title">
+  <main class="page" id="main" tabindex="-1">
+    <section class="intro" id="about" aria-labelledby="intro-title">
+      <h1 id="intro-title">Mehmet <strong>Efe Lorasdagi</strong></h1>
+      <div class="intro-layout">
         <div class="intro-copy">
-          <p class="eyebrow">PhD student · UCLA ECE</p>
-          <h1 id="intro-title">Hi, I’m Efe.</h1>
-          <p class="full-name">Mehmet Efe Lorasdagi</p>
           <p>I’m a PhD student in Electrical and Computer Engineering at UCLA, advised by <a href="https://samueli.ucla.edu/people/vwani-roychowdhury/">Prof. Vwani Roychowdhury</a>.</p>
           <p>I work on language models, reinforcement learning, and neural signal processing. I’m interested in how learning systems can improve with experience—from post-training language models to making sense of neural recordings.</p>
           <p>Before UCLA, I completed my bachelor’s and master’s at Bilkent University, where I worked with <a href="https://www.ee.bilkent.edu.tr/~kozat/">Prof. Süleyman S. Kozat</a>. I also spent two years building machine learning and retrieval systems at Databoss.</p>
-          <div class="social-links" aria-label="Contact and profiles">
-            <a href="mailto:lorasdagi@g.ucla.edu">Email <span aria-hidden="true">↗</span></a>
-            <a href="https://scholar.google.com/citations?user=m8BtuKkAAAAJ&amp;hl=en">Google Scholar <span aria-hidden="true">↗</span></a>
-            <a href="https://github.com/mefe06">GitHub <span aria-hidden="true">↗</span></a>
-            <a href="assets/cv.pdf">CV <span aria-hidden="true">↗</span></a>
-          </div>
         </div>
-      </section>
-
-      <section class="section research" id="research" aria-labelledby="research-title">
-        <div class="section-heading"><h2 id="research-title">What I’m working on</h2><span class="section-note">Research interests</span></div>
-        <div class="research-list">
-          <div><h3>Language models &amp; agents</h3><p>I study when reasoning helps language models recall facts and how well their confidence tracks accuracy. I also work on post-training and agents that retrieve and organize information for deep research.</p></div>
-          <div><h3>Learning from neural signals</h3><p>I look for scalp EEG biomarkers that distinguish seizure presentations and study how dataset size and signal quality affect what we can detect. My related work includes neural population event modeling and multimodal analysis of seizure videos.</p></div>
-          <div><h3>Learning over time</h3><p>Continual learning, adaptive feature selection, and experience replay for continuous control.</p></div>
+        <div class="profile">
+          <address><a href="mailto:lorasdagi@g.ucla.edu">lorasdagi@g.ucla.edu</a></address>
+          <ul class="profile-links" role="list">
+            <li><a href="https://scholar.google.com/citations?user=m8BtuKkAAAAJ&amp;hl=en">Google Scholar</a></li>
+            <li><a href="https://github.com/mefe06">GitHub</a></li>
+          </ul>
         </div>
-      </section>
+      </div>
+    </section>
 
-      <section class="section" aria-labelledby="updates-title">
-        <div class="section-heading"><h2 id="updates-title">A few recent updates</h2></div>
-        <ul class="updates">
-          <li><span class="section-note">UCLA ECE</span><span>Passed my PhD preliminary exams.</span></li>
-          <li><time datetime="2026-08">Summer 2026</time><span>Mentored the Aerospace Corporation project in the <a href="https://www.ipam.ucla.edu/">IPAM</a> Research in Industrial Projects for Students (RIPS) program.</span></li>
-          <li><time datetime="2026">2026</time><span>Our <a href="https://arxiv.org/abs/2605.03352">multimodal LLM study of seizure semiology</a> was accepted for a poster presentation at IEEE EMBC.</span></li>
-          <li><time datetime="2025-09">Sep 2025</time><span>Started my PhD at UCLA, supported by an ECE departmental fellowship.</span></li>
-        </ul>
-      </section>
+    <section class="section" id="news" aria-labelledby="updates-title">
+      <h2 id="updates-title">News &amp; highlights</h2>
+      <ul class="updates" role="list">
+        <li><span class="update-date">UCLA ECE</span><span>Passed my PhD preliminary exams.</span></li>
+        <li><span class="update-date">Summer 2026</span><span>Mentored the Aerospace Corporation project in the <a href="https://www.ipam.ucla.edu/">IPAM</a> Research in Industrial Projects for Students (RIPS) program.</span></li>
+        <li><time class="update-date" datetime="2026">2026</time><span>Our <a href="https://arxiv.org/abs/2605.03352">multimodal LLM study of seizure semiology</a> was accepted for a poster presentation at IEEE EMBC.</span></li>
+        <li><time class="update-date" datetime="2025-09">Sep 2025</time><span>Started my PhD at UCLA, supported by an ECE departmental fellowship.</span></li>
+      </ul>
+    </section>
 
-      <section class="section" id="background" aria-labelledby="background-title">
-        <div class="section-heading"><h2 id="background-title">Along the way</h2><a class="section-note" href="assets/cv.pdf">Full CV ↗</a></div>
-        <div class="background-columns">
-          <div><h3 class="small-heading">Education</h3>
-            <dl class="history">
-              <div><dt>UCLA <span>2025–present</span></dt><dd>PhD, Electrical and Computer Engineering</dd></div>
-              <div><dt>Bilkent University <span>2023–2025</span></dt><dd>MS, Electrical and Electronics Engineering</dd></div>
-              <div><dt>Bilkent University <span>2019–2023</span></dt><dd>BS, Electrical and Electronics Engineering</dd></div>
-            </dl>
-          </div>
-          <div><h3 class="small-heading">Experience &amp; service</h3>
-            <dl class="history">
-              <div><dt>Databoss <span>2023–2025</span></dt><dd>Machine Learning Engineer · Prediction, retrieval and agentic LLM systems</dd></div>
-              <div><dt>Fraunhofer IIS <span>Summer 2022</span></dt><dd>Research Intern · Text-to-speech and GPU inference optimization</dd></div>
-              <div><dt>Teaching</dt><dd>Former Bilkent industrial design project TA</dd></div>
-            </dl>
-          </div>
+    <section class="section" id="publications" aria-labelledby="publications-title">
+      <h2 id="publications-title">Selected publications</h2>
+      <ul class="publications" role="list">
+        <li>
+          <h3><a href="https://arxiv.org/abs/2605.03352">Can Multimodal Large Language Models Understand Pathologic Movements? A Pilot Study on Seizure Semiology</a></h3>
+          <p>L. Zhang, T. Monsoor, <strong>M. E. Lorasdagi</strong>, P. Sinha, C. Han, P. Li, Y. Wang, J. Pasqua, C. McCrimmon, R. Mazumder, and V. Roychowdhury</p>
+          <p><cite>IEEE EMBC</cite>, 2026</p>
+        </li>
+        <li>
+          <h3><a href="https://doi.org/10.1109/LSP.2025.3537997">Fitting Multiple Machine Learning Models With Performance Based Clustering</a></h3>
+          <p><strong>M. E. Lorasdagi</strong>, A. B. Koc, A. T. Koc, and S. S. Kozat</p>
+          <p><cite>IEEE Signal Processing Letters</cite>, 2025</p>
+        </li>
+        <li>
+          <h3><a href="https://doi.org/10.1007/s00521-024-10913-9">Binary feature mask optimization for feature selection</a></h3>
+          <p><strong>M. E. Lorasdagi</strong>*, M. Y. Turali*, and S. S. Kozat</p>
+          <p><cite>Neural Computing and Applications</cite>, 2025</p>
+        </li>
+        <li>
+          <h3><a href="https://doi.org/10.1007/s11760-024-03411-x">AFS-BM: enhancing model performance through adaptive feature selection with binary masking</a></h3>
+          <p>M. Y. Turali*, <strong>M. E. Lorasdagi</strong>*, and S. S. Kozat</p>
+          <p><cite>Signal, Image and Video Processing</cite>, 2024</p>
+        </li>
+      </ul>
+      <p class="publication-note">* Equal contribution.</p>
+    </section>
+
+    <section class="section" id="research" aria-labelledby="research-title">
+      <h2 id="research-title">Research interests</h2>
+      <div class="research-list">
+        <div>
+          <h3>Language models &amp; agents</h3>
+          <p>I study when reasoning helps language models recall facts and how well their confidence tracks accuracy. I also work on post-training and agents that retrieve and organize information for deep research.</p>
         </div>
-      </section>
+        <div>
+          <h3>Learning from neural signals</h3>
+          <p>I look for scalp EEG biomarkers that distinguish seizure presentations and study how dataset size and signal quality affect what we can detect. My related work includes neural population event modeling and multimodal analysis of seizure videos.</p>
+        </div>
+        <div>
+          <h3>Learning over time</h3>
+          <p>Continual learning, adaptive feature selection, and experience replay for continuous control.</p>
+        </div>
+      </div>
+    </section>
 
-    </main>
-    <footer><span>Mehmet Efe Lorasdagi</span><span>Updated <time datetime="2026-11">November 2026</time> · <a href="https://github.com/mefe06/mefe06.github.io">Site source ↗</a></span></footer>
-  </div>
+    <section class="section" id="background" aria-labelledby="background-title">
+      <h2 id="background-title">Background</h2>
+      <div class="background-columns">
+        <div>
+          <h3>Education</h3>
+          <dl class="history">
+            <div><dt>UCLA <span>2025–present</span></dt><dd>PhD, Electrical and Computer Engineering</dd></div>
+            <div><dt>Bilkent University <span>2023–2025</span></dt><dd>MS, Electrical and Electronics Engineering</dd></div>
+            <div><dt>Bilkent University <span>2019–2023</span></dt><dd>BS, Electrical and Electronics Engineering</dd></div>
+          </dl>
+        </div>
+        <div>
+          <h3>Experience &amp; service</h3>
+          <dl class="history">
+            <div><dt>Databoss <span>2023–2025</span></dt><dd>Machine Learning Engineer · Prediction, retrieval and agentic LLM systems</dd></div>
+            <div><dt>Fraunhofer IIS <span>Summer 2022</span></dt><dd>Research Intern · Text-to-speech and GPU inference optimization</dd></div>
+            <div><dt>Teaching</dt><dd>Former Bilkent industrial design project TA</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="page footer-content">
+      <span>Mehmet Efe Lorasdagi</span>
+      <span>Updated <time datetime="2026-12">December 2026</time> · <a href="https://github.com/mefe06/mefe06.github.io">Site source</a></span>
+    </div>
+  </footer>
 </body>
 </html>

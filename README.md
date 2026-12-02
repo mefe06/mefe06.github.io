@@ -1,6 +1,6 @@
 # Efe Lorasdagi's academic homepage
 
-A lightweight, responsive personal website for GitHub Pages. No build system or dependencies.
+A lightweight, responsive personal website for GitHub Pages. No build step required.
 
 Live site: https://lorasdagi.com/
 
@@ -8,13 +8,14 @@ GitHub address: https://mefe06.github.io/ (redirects to the custom domain).
 
 ## Updating the site
 
-- Edit `index.html` to change biography, research interests, updates, and experience.
+- Edit `index.html` to change the biography, news, selected publications, research interests, and background.
+- Add notes and links in `misc/index.html`. The HTML comment below the empty message has a starter list.
 - Edit `style.css` to change the appearance.
 - The homepage is intentionally photo-free for now.
 - Replace `assets/cv.pdf` with a current public CV. Keep private contact information out of the public copy.
 - Update the footer date when making content changes.
 
-The homepage is intentionally concise. Publication details are available through Google Scholar and the linked CV.
+The homepage lists selected publications. Google Scholar and the CV provide more publication details.
 
 ## GitHub Pages
 
